@@ -1,4 +1,4 @@
-![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwis_MPKkJ_jAhURK80KHeyIAvUQjRx6BAgBEAU&url=https%3A%2F%2Ftwitter.com%2Fthebossman102&psig=AOvVaw30hI8eMP_J8xzhJKw9_PvA&ust=1562462513180073)
+![](https://pbs.twimg.com/profile_images/718983490474147840/WtDoDW9j.jpg)
 
 
 1. \ban <@user> <reason> - Bans a user from the server 
